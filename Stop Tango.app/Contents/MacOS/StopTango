@@ -1,0 +1,9 @@
+#!/bin/bash
+HERE_APP="$(cd "$(dirname "$0")/../../.." && pwd)"
+mkdir -p "$HERE_APP/logs" && touch "$HERE_APP/logs/STOP"
+/usr/bin/pkill -x say
+/usr/bin/pkill -f "tango.menubar"
+/usr/bin/pkill -f "tango --wake"
+/usr/bin/pkill -f "TangoRuntime.app"
+/usr/bin/osascript -e 'display notification "Tango and its voice have been stopped." with title "Stop Tango"' >/dev/null 2>&1
+exit 0

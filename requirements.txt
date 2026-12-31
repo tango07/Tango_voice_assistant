@@ -1,0 +1,7 @@
+anthropic>=0.40
+numpy
+sounddevice
+faster-whisper
+rumps; sys_platform == "darwin"
+pyobjc-framework-AVFoundation; sys_platform == "darwin"
+mcp>=1.2,<2

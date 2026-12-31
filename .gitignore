@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated on each Mac (rebuilt automatically by bootstrap.sh)
+runtime/
+
+# Private: what the mic heard, screenshots of your screen, your personal settings
+logs/
+screenshots/
+tango_settings.json
+
+# macOS
+.DS_Store
