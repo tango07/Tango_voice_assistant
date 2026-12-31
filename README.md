@@ -187,7 +187,3 @@ The tests run on any OS. They fake the microphone, `say`, Claude, Whisper, AVFou
 ## Roadmap
 
 Window toggles for interrupt and follow-up, calendar and mail tools, AgentDesk approval cards for screen tools, a proper app icon, a dedicated wake-word model, and a signed and notarized build.
-
-## License
-
-No license has been chosen yet. Add one (for example MIT) before others reuse the code.
